@@ -1,0 +1,17 @@
+{
+  "name": "Inshift Brokers · UAE Partner Portal",
+  "short_name": "Inshift Brokers",
+  "description": "UAE Broker & Agent Portal for quotes, 1-tap payment links, renewals, and commissions.",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
